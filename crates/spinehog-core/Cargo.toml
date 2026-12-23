@@ -23,7 +23,7 @@ goblin = "0.10"
 plist = "1"
 zip = { version = "9.10", default-features = false, features = ["deflate"] }
 directories = "6"
-notify = "6"
+notify = "9"
 notify-rust = "4"
 ureq = { version = "2", features = ["json"] }
 uuid = { version = "1", features = ["v4"] }
