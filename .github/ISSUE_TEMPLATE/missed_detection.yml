@@ -1,0 +1,28 @@
+name: Missed detection
+description: Spinehog does not detect a known malicious file
+labels: [detection]
+body:
+  - type: markdown
+    attributes:
+      value: "**Never attach malware** or post a direct download link. Give the hash and a public analysis page (MalwareBazaar, VirusTotal, a vendor report)."
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256
+    validations: { required: true }
+  - type: input
+    id: family
+    attributes:
+      label: Malware family, if known
+  - type: textarea
+    id: refs
+    attributes:
+      label: Public references
+      description: Links to MalwareBazaar, VirusTotal or a vendor write-up.
+    validations: { required: true }
+  - type: dropdown
+    id: os
+    attributes:
+      label: Target platform
+      options: [macOS, Windows, Linux, Android, Cross-platform]
+    validations: { required: true }

@@ -1,0 +1,14 @@
+target/
+node_modules/
+app/dist/
+.DS_Store
+
+# Local-only files: never commit
+.env
+.env.*
+*.ips
+*.log
+.idea/
+.vscode/
+spinehog-data/
+*.quarantine

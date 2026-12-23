@@ -1,0 +1,30 @@
+name: False positive
+description: Spinehog flags a clean file
+labels: [false-positive, detection]
+body:
+  - type: markdown
+    attributes:
+      value: "Do **not** upload private files. A hash, the rule name and where the file comes from are usually enough."
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256 of the file
+      description: "macOS/Linux: `shasum -a 256 <file>`. Windows: `Get-FileHash <file>`."
+    validations: { required: true }
+  - type: input
+    id: rule
+    attributes:
+      label: Finding shown by Spinehog
+      placeholder: e.g. Win_PowerShell_DownloadCradle, heuristic double extension…
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes:
+      label: Where the file comes from
+      description: App or package name, version and official download link.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Spinehog version or commit
+    validations: { required: true }

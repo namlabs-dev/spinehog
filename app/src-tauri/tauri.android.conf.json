@@ -1,0 +1,5 @@
+{
+  "identifier": "app.spinehog.mobile",
+  "app": { "windows": [{ "label": "main", "title": "Spinehog" }] },
+  "bundle": { "android": { "minSdkVersion": 26 } }
+}

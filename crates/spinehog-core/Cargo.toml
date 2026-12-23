@@ -1,0 +1,41 @@
+[package]
+name = "spinehog-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+description = "Spinehog scanning engine: hashes, YARA, heuristics, signatures, persistence, quarantine, realtime"
+build = "build.rs"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+yara-x = { version = "1.25", features = ["pulley"] }
+sha2 = "0.10"
+md-5 = "0.10"
+hex = "0.4"
+walkdir = "2"
+rayon = "1"
+goblin = "0.10"
+plist = "1"
+zip = { version = "9.10", default-features = false, features = ["deflate"] }
+directories = "6"
+notify = "6"
+notify-rust = "4"
+ureq = { version = "2", features = ["json"] }
+uuid = { version = "1", features = ["v4"] }
+once_cell = "1"
+parking_lot = "0.12"
+log = "0.4"
+sys-locale = "0.3"
+sysinfo = "0.38"
+
+[dev-dependencies]
+tempfile = "3"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+xattr = "1"
+libc = "0.2"

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as the page background in app/src/theme/colors.css. -->
+    <color name="window_background">#111412</color>
+</resources>

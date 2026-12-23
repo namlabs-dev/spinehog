@@ -1,0 +1,38 @@
+name: Bug report
+description: Spinehog crashes or does something wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open Spinehog\n2. Click Run Smart Scan\n3. …"
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Spinehog version or commit
+    validations: { required: true }
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [macOS (Apple Silicon), macOS (Intel), Windows, Linux, Other]
+    validations: { required: true }
+  - type: input
+    id: osver
+    attributes:
+      label: OS version
+      placeholder: macOS 27.2, Windows 11 24H2, Ubuntu 24.04…
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or logs
+      description: Remove usernames, file paths and anything private before pasting.
+      render: text
