@@ -14,7 +14,7 @@ serde.workspace = true
 serde_json.workspace = true
 chrono.workspace = true
 yara-x = { version = "1.25", features = ["pulley"] }
-sha2 = "0.10"
+sha2 = "0.11"
 md-5 = "0.10"
 hex = "0.4"
 walkdir = "2"
