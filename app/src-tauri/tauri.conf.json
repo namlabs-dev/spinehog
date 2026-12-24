@@ -36,7 +36,7 @@
       "appimage"
     ],
     "category": "Utility",
-    "shortDescription": "Multi-layer virus, trojan and malware scanner",
+    "shortDescription": "Multi-layer malware scanner",
     "copyright": "GPL-3.0-or-later",
     "resources": {
       "../../LICENSE": "LICENSE",

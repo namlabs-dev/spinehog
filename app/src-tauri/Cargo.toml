@@ -5,7 +5,7 @@ edition.workspace = true
 license.workspace = true
 rust-version.workspace = true
 repository.workspace = true
-description = "Spinehog desktop antivirus"
+description = "Spinehog desktop malware scanner"
 
 [lib]
 name = "spinehog_app_lib"

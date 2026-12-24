@@ -15,7 +15,7 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::Arc;
 
 #[derive(Parser)]
-#[command(name = "spinehog", version, about = "Spinehog: multi-layer virus, trojan and malware scanner")]
+#[command(name = "spinehog", version, about = "Spinehog: multi-layer malware scanner")]
 struct Cli {
     /// Output language: en, vi or ja (default: the `language` setting, then the OS language)
     #[arg(long, global = true, value_name = "LANG")]

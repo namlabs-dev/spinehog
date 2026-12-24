@@ -1,12 +1,13 @@
-# Spinehog: open-source antivirus and malware scanner 🦔
+# Spinehog: open-source malware scanner 🦔
 
 [![CI](https://github.com/namlabs-dev/spinehog/actions/workflows/ci.yml/badge.svg)](https://github.com/namlabs-dev/spinehog/actions/workflows/ci.yml)
 [![License: GPL v3 or later](https://img.shields.io/badge/license-GPL--3.0--or--later-0b5c44)](LICENSE)
 [![Pull requests welcome](https://img.shields.io/badge/pull%20requests-welcome-0b5c44)](CONTRIBUTING.md)
 
-**Spinehog is a free, open-source antivirus for macOS, Linux and Android.** It finds viruses, trojans, stealers and
-ransomware with file hashes, YARA rules and heuristics, and it shows the reason for every detection. It is written in
-Rust with a [Tauri](https://tauri.app) app, works offline, and has no account, ads or telemetry.
+**Spinehog is a free, open-source malware scanner for macOS, Linux and Android.** It finds malware such as viruses,
+trojans, stealers and ransomware with file hashes, YARA rules and heuristics, and it shows the reason for every
+detection. It is written in Rust with a [Tauri](https://tauri.app) app, works offline, and has no account, ads or
+telemetry.
 
 ![Spinehog desktop antivirus: status page with the scan button and the list of things to fix](docs/images/desktop-antivirus.png)
 
